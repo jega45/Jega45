@@ -1,0 +1,112 @@
+{
+  "username": "jega45",
+  "name": "JAYARAJ",
+  "role": "Java Full-Stack Developer · Spring Boot, REST APIs & React",
+  "location": "Salem, Tamil Nadu, India",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 0.19,
+    "top": 0.02,
+    "width": 0.64,
+    "height": 0.64
+  },
+  "about": [
+    {
+      "message": "Building Java CRUD apps, Spring Boot REST APIs & React interfaces",
+      "date": "2026-12"
+    },
+    {
+      "message": "Practicing Java Collections, Stream API, JSP/Servlet & SQL",
+      "date": "2026-10"
+    },
+    {
+      "message": "Shipped HoneyDo, EventHub, Employee Management & Portfolio",
+      "date": "2026-08"
+    },
+    {
+      "message": "B.E. Computer Science & Engineering · Excel Engineering College",
+      "date": "2020-2024"
+    }
+  ],
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "JavaScript",
+    "React",
+    "HTML5",
+    "CSS3",
+    "Bootstrap 5",
+    "SQL",
+    "REST API",
+    "JSP & Servlet",
+    "Android Studio",
+    "Git",
+    "GitHub",
+    "Vercel",
+    "IntelliJ IDEA",
+    "Tomcat"
+  ],
+  "projects": [
+    {
+      "name": "Personal Portfolio",
+      "url": "https://jega-eight.vercel.app",
+      "description": "Responsive Bootstrap 5 portfolio with collapsible nav, animated role text & email contact form.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "tags": ["bootstrap-5", "responsive", "portfolio"]
+    },
+    {
+      "name": "Employee Management",
+      "url": "https://github.com/jega45",
+      "description": "Console-based Java CRUD app with encapsulated Employee model, Collections, validation & payroll summaries.",
+      "language": "Java",
+      "languageColor": "#b07219",
+      "tags": ["core-java", "collections", "crud"]
+    },
+    {
+      "name": "EventHub",
+      "url": "https://github.com/jega45",
+      "description": "Responsive event discovery & booking interface with cards, category filters, search & browser state.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["html5", "css3", "localStorage"]
+    },
+    {
+      "name": "HoneyDo",
+      "url": "https://github.com/jega45",
+      "description": "Home services booking marketplace for 50+ categories with customer, provider & admin workflows.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["marketplace", "scheduling", "chat"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "jega-eight.vercel.app",
+      "url": "https://jega-eight.vercel.app",
+      "icon": "globe"
+    },
+    {
+      "label": "GitHub",
+      "handle": "jega45",
+      "url": "https://github.com/jega45",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "j-jayaraj",
+      "url": "https://www.linkedin.com/in/j-jayaraj-a28513280",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "jagan45cs@gmail.com",
+      "url": "mailto:jagan45cs@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "accent": "red"
+  }
+}
