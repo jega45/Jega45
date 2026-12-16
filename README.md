@@ -1,9 +1,9 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="JAYARAJ — Java Full-Stack Developer · Spring Boot, REST APIs &amp; React" src="profile/cards/header-light.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="JEGA — Java Full-Stack Developer · Spring Boot, REST APIs &amp; React" src="profile/cards/header-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="About JAYARAJ as a git log" src="profile/cards/about-light.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img alt="About JEGA as a git log" src="profile/cards/about-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
