@@ -358,6 +358,8 @@ export async function renderStackCard({ config, mode }) {
       y: 26,
       size: 40,
       color: palette.accent,
+      mode,
+      useBrandColor: true,
     });
 
     return `
@@ -935,6 +937,8 @@ export async function renderLinkCard({ link, index, config, mode }) {
     y: 26,
     size: 28,
     color: palette.accent,
+    mode,
+    useBrandColor: true,
   });
 
   const handle = link.handle || link.label;

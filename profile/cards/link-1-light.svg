@@ -60,7 +60,7 @@
 
   <g class="lnk-inner" style="animation-delay:0.10s">
     <rect x="14" y="16" width="48" height="48" rx="10" fill="#F6EAE1" stroke="#EAD3CC" stroke-width="1.2"/>
-    <g transform="translate(24, 26) scale(1.1667)" color="#E1141A"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="4" ry="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="3.8" y1="12" x2="20.2" y2="12" stroke="currentColor" stroke-width="1.6"/></g>
+    <g transform="translate(24, 26) scale(1.1667)" color="#0EA5E9"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="4" ry="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><line x1="3.8" y1="12" x2="20.2" y2="12" stroke="currentColor" stroke-width="1.6"/></g>
     <text x="76" y="37" font-size="15" font-weight="700" fill="#1E0B0C">Portfolio</text>
     <text x="76" y="57" font-size="11" fill="#7A5E5A">jega-eight.vercel.app</text>
   </g>

@@ -49,7 +49,6 @@ const ALIAS_MAP = {
   'vue.js': 'siVuedotjs',
   svelte: 'siSvelte',
   mongodb: 'siMongodb',
-  mysql: 'siMysql',
   sqlite: 'siSqlite',
   prisma: 'siPrisma',
   kubernetes: 'siKubernetes',
@@ -67,6 +66,19 @@ const ALIAS_MAP = {
   x: 'siX',
   twitter: 'siX',
   youtube: 'siYoutube',
+};
+
+const FALLBACK_BRAND_HEX = {
+  java: 'ED8B00',
+  sql: '336791',
+  'rest api': '10B981',
+  'jsp & servlet': 'F89820',
+  globe: '0EA5E9',
+  linkedin: '0A66C2',
+  email: 'EA4335',
+  mail: 'EA4335',
+  aws: 'FF9900',
+  vscode: '007ACC',
 };
 
 /**
@@ -137,19 +149,75 @@ function toSimpleIconExportName(name) {
   return 'si' + cleaned[0].toUpperCase() + cleaned.slice(1);
 }
 
+function parseHex(hex) {
+  const clean = String(hex || '').replace('#', '');
+  if (clean.length !== 6) return null;
+  return [
+    parseInt(clean.slice(0, 2), 16),
+    parseInt(clean.slice(2, 4), 16),
+    parseInt(clean.slice(4, 6), 16),
+  ];
+}
+
+function toHex(r, g, b) {
+  const clamp = (n) => Math.max(0, Math.min(255, Math.round(n))).toString(16).padStart(2, '0');
+  return `#${clamp(r)}${clamp(g)}${clamp(b)}`;
+}
+
+function relativeLuminance(r, g, b) {
+  const lin = (c) => {
+    const s = c / 255;
+    return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4);
+  };
+  return 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+}
+
 /**
- * Render an inline SVG <g> icon scaled to `size` at `(x, y)` in `color`.
+ * Adjust an official brand hex color only when it would blend into light or dark card surfaces.
  */
-export function renderIcon(name, { x = 0, y = 0, size = 24, color = 'currentColor' } = {}) {
+function adjustBrandColorForMode(hex, mode) {
+  const rgb = parseHex(hex);
+  if (!rgb) return null;
+  const [r, g, b] = rgb;
+  const lum = relativeLuminance(r, g, b);
+
+  if (mode === 'dark') {
+    if (lum < 0.03) return '#FBF3EC'; // Pure/near-black brands (Vercel, GitHub, IntelliJ)
+    if (lum < 0.14) {
+      // Gently lift deep blues/purples (e.g. CSS #663399, SQL #336791, LinkedIn #0A66C2)
+      const mix = 0.34;
+      return toHex(r + (255 - r) * mix, g + (255 - g) * mix, b + (255 - b) * mix);
+    }
+    return `#${hex.replace('#', '')}`;
+  }
+
+  // Light mode (#F6EAE1 cream tile): only invert pure/near-white brands so they stay visible
+  if (lum > 0.82) {
+    return '#1E0B0C';
+  }
+  return `#${hex.replace('#', '')}`;
+}
+
+/**
+ * Render an inline SVG <g> icon scaled to `size` at `(x, y)` in original brand color (or fallback color).
+ */
+export function renderIcon(
+  name,
+  { x = 0, y = 0, size = 24, color = 'currentColor', mode = 'dark', useBrandColor = false } = {},
+) {
   const lower = String(name || '').trim().toLowerCase();
   const aliasKey = ALIAS_MAP[lower] || toSimpleIconExportName(lower);
   const si = aliasKey ? simpleIcons[aliasKey] : null;
   const scale = size / 24;
 
+  const rawBrandHex = si?.hex || FALLBACK_BRAND_HEX[lower];
+  const resolvedColor =
+    useBrandColor && rawBrandHex ? adjustBrandColorForMode(rawBrandHex, mode) || color : color;
+
   if (si?.path) {
-    return `<g transform="translate(${x}, ${y}) scale(${scale.toFixed(4)})"><path d="${si.path}" fill="${color}"/></g>`;
+    return `<g transform="translate(${x}, ${y}) scale(${scale.toFixed(4)})"><path d="${si.path}" fill="${resolvedColor}"/></g>`;
   }
 
   const fallback = LINE_FALLBACKS[lower] || LINE_FALLBACKS.default;
-  return `<g transform="translate(${x}, ${y}) scale(${scale.toFixed(4)})" color="${color}">${fallback}</g>`;
+  return `<g transform="translate(${x}, ${y}) scale(${scale.toFixed(4)})" color="${resolvedColor}">${fallback}</g>`;
 }

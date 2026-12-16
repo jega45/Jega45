@@ -60,7 +60,7 @@
 
   <g class="lnk-inner" style="animation-delay:0.46s">
     <rect x="14" y="16" width="48" height="48" rx="10" fill="#1B0E10" stroke="#2E1A1C" stroke-width="1.2"/>
-    <g transform="translate(24, 26) scale(1.1667)" color="#FF5A5E"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 6.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g transform="translate(24, 26) scale(1.1667)" color="#EA4335"><rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 6.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
     <text x="76" y="37" font-size="15" font-weight="700" fill="#FBF3EC">Email</text>
     <text x="76" y="57" font-size="11" fill="#A98F8B">jagan45cs@gmail.com</text>
   </g>
