@@ -28,16 +28,19 @@ export async function renderHeaderCard({ config, avatarGrid, mode }) {
   const height = 420;
   const palette = getPalette(config.theme?.accent, mode);
 
-  // Portrait geometry (40x40 squares)
-  const pCell = 7;
-  const pGap = 1.5;
-  const pStep = pCell + pGap; // 8.5 -> 338.5 total
+  // Portrait geometry (scales dynamically to avatarGrid resolution, e.g. 80x80)
+  const gridSize = avatarGrid.length || 40;
+  const totalSpan = 338.5;
+  const pGap = gridSize >= 70 ? 0.8 : gridSize >= 56 ? 1.1 : 1.5;
+  const pStep = (totalSpan + pGap) / gridSize;
+  const pCell = (pStep - pGap).toFixed(2);
+  const pRx = gridSize >= 64 ? '0.9' : '1.8';
   const pOriginX = 46;
   const pOriginY = 41;
 
   const portraitRects = [];
-  for (let y = 0; y < 40; y++) {
-    for (let x = 0; x < 40; x++) {
+  for (let y = 0; y < gridSize; y++) {
+    for (let x = 0; x < gridSize; x++) {
       const level = avatarGrid[y][x];
       // For dark mode, flip the tonal index so bright features pop against dark card
       let fill;
@@ -49,10 +52,10 @@ export async function renderHeaderCard({ config, avatarGrid, mode }) {
       }
       const rx = (pOriginX + x * pStep).toFixed(1);
       const ry = (pOriginY + y * pStep).toFixed(1);
-      const delay = ((x + y) * 0.016).toFixed(3);
+      const delay = ((x + y) * (40 / gridSize) * 0.016).toFixed(3);
       const cls = level === 0 ? 'px-bg' : 'px-face';
       portraitRects.push(
-        `<rect class="${cls}" x="${rx}" y="${ry}" width="${pCell}" height="${pCell}" rx="1.8" fill="${fill}" style="animation-delay:${delay}s"/>`,
+        `<rect class="${cls}" x="${rx}" y="${ry}" width="${pCell}" height="${pCell}" rx="${pRx}" fill="${fill}" style="animation-delay:${delay}s"/>`,
       );
     }
   }
