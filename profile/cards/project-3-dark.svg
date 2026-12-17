@@ -70,23 +70,31 @@
     <text x="30" y="104" font-size="14" fill="#A98F8B">cards, category filters, search &amp; browser state.</text>
   </g>
   
-    <g class="prj-el" transform="translate(30, 160)" style="animation-delay:0.59s">
-      <rect width="60" height="24" rx="6" fill="#241214" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="10" y="16" font-size="11.5" font-weight="700" fill="#A98F8B">html5</text>
+    <g transform="translate(30, 160)">
+      <g class="prj-el" style="animation-delay:0.59s">
+        <rect width="60" height="24" rx="6" fill="#241214" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="10" y="16" font-size="11.5" font-weight="700" fill="#A98F8B">html5</text>
+      </g>
     </g>
 
-    <g class="prj-el" transform="translate(98, 160)" style="animation-delay:0.67s">
-      <rect width="52" height="24" rx="6" fill="#241214" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="10" y="16" font-size="11.5" font-weight="700" fill="#A98F8B">css3</text>
+    <g transform="translate(98, 160)">
+      <g class="prj-el" style="animation-delay:0.67s">
+        <rect width="52" height="24" rx="6" fill="#241214" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="10" y="16" font-size="11.5" font-weight="700" fill="#A98F8B">css3</text>
+      </g>
     </g>
 
-    <g class="prj-el" transform="translate(158, 160)" style="animation-delay:0.75s">
-      <rect width="116" height="24" rx="6" fill="#241214" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="10" y="16" font-size="11.5" font-weight="700" fill="#A98F8B">localStorage</text>
+    <g transform="translate(158, 160)">
+      <g class="prj-el" style="animation-delay:0.75s">
+        <rect width="116" height="24" rx="6" fill="#241214" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="10" y="16" font-size="11.5" font-weight="700" fill="#A98F8B">localStorage</text>
+      </g>
     </g>
-  <g class="prj-el" transform="translate(600, 176)" style="animation-delay:0.69s">
-    <circle cx="-110" cy="-4" r="5" fill="#f1e05a"/>
-    <text x="-98" y="0" font-size="13" font-weight="700" fill="#FBF3EC">JavaScript</text>
+  <g transform="translate(600, 176)">
+    <g class="prj-el" style="animation-delay:0.69s">
+      <circle cx="-110" cy="-4" r="5" fill="#f1e05a"/>
+      <text x="-98" y="0" font-size="13" font-weight="700" fill="#FBF3EC">JavaScript</text>
+    </g>
   </g>
 
 </svg>

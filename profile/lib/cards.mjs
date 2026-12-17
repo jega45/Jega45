@@ -265,16 +265,18 @@ export async function renderAboutCard({ config, mode }) {
            </g>`
         : '';
     const msgX = idx === 0 ? 290 : 152;
-    const maxMsgChars = idx === 0 ? 64 : 78;
+    const maxMsgChars = idx === 0 ? 72 : 84;
     const displayMsg = msg.length > maxMsgChars ? msg.slice(0, maxMsgChars - 1) + '…' : msg;
 
     return `
-    <g class="commit-row" transform="translate(46, ${y})" style="animation-delay:${delay}s">
-      <rect x="0" y="-8" width="16" height="16" rx="3.5" fill="${nodeColor}" stroke="${palette.card}" stroke-width="2.5"/>
-      <text x="34" y="4" font-size="14" font-weight="700" fill="${palette.accent}">${hash}</text>
-      ${headBadge}
-      <text x="${msgX}" y="4" font-size="15" font-weight="400" fill="${palette.text}">${escapeXml(displayMsg)}</text>
-      <text x="${width - 92}" y="4" text-anchor="end" font-size="13" font-weight="400" fill="${palette.secondary}">${escapeXml(date)}</text>
+    <g transform="translate(46, ${y})">
+      <g class="commit-row" style="animation-delay:${delay}s">
+        <rect x="0" y="-8" width="16" height="16" rx="3.5" fill="${nodeColor}" stroke="${palette.card}" stroke-width="2.5"/>
+        <text x="34" y="4" font-size="14" font-weight="700" fill="${palette.accent}">${hash}</text>
+        ${headBadge}
+        <text x="${msgX}" y="4" font-size="15" font-weight="400" fill="${palette.text}">${escapeXml(displayMsg)}</text>
+        <text x="${width - 92}" y="4" text-anchor="end" font-size="13" font-weight="400" fill="${palette.secondary}">${escapeXml(date)}</text>
+      </g>
     </g>`;
   });
 
@@ -574,12 +576,14 @@ export async function renderLanguagesCard({ config, githubData, mode }) {
     const pct = `${lang.count}%`;
     textParts.push(lang.name, pct);
     return `
-    <g class="lang-legend" transform="translate(${legendX}, ${y})" style="animation-delay:${delay}s">
-      <rect x="0" y="-12" width="16" height="16" rx="4" fill="${lang.color}"/>
-      <text x="26" y="1" font-size="14" font-weight="700" fill="${palette.text}">${escapeXml(lang.name)}</text>
-      <text x="264" y="1" text-anchor="end" font-size="14" font-weight="700" fill="${palette.secondary}">${pct}</text>
-      <rect x="26" y="11" width="238" height="4" rx="2" fill="${palette.squares[0]}"/>
-      <rect x="26" y="11" width="${Math.max(4, Math.round((lang.count / 100) * 238))}" height="4" rx="2" fill="${lang.color}"/>
+    <g transform="translate(${legendX}, ${y})">
+      <g class="lang-legend" style="animation-delay:${delay}s">
+        <rect x="0" y="-12" width="16" height="16" rx="4" fill="${lang.color}"/>
+        <text x="26" y="1" font-size="14" font-weight="700" fill="${palette.text}">${escapeXml(lang.name)}</text>
+        <text x="264" y="1" text-anchor="end" font-size="14" font-weight="700" fill="${palette.secondary}">${pct}</text>
+        <rect x="26" y="11" width="238" height="4" rx="2" fill="${palette.squares[0]}"/>
+        <rect x="26" y="11" width="${Math.max(4, Math.round((lang.count / 100) * 238))}" height="4" rx="2" fill="${lang.color}"/>
+      </g>
     </g>`;
   });
 
@@ -713,11 +717,13 @@ export async function renderStreakCard({ config, githubData, mode }) {
     const delay = (0.4 + i * 0.2).toFixed(2);
     textParts.push(sc.label, sc.value, sc.sub);
     return `
-    <g class="stat-box" transform="translate(${panelX}, ${sy})" style="animation-delay:${delay}s">
-      <rect width="${panelW}" height="68" rx="10" fill="${palette.cardAlt}" stroke="${palette.border}" stroke-width="1.2"/>
-      <text x="16" y="23" font-size="12" font-weight="700" fill="${palette.secondary}">${escapeXml(sc.label)}</text>
-      <text x="${panelW - 16}" y="25" text-anchor="end" font-size="18" font-weight="700" fill="${i === 2 ? palette.accent : palette.text}">${escapeXml(sc.value)}</text>
-      <text x="16" y="49" font-size="11.5" fill="${palette.secondary}">${escapeXml(sc.sub)}</text>
+    <g transform="translate(${panelX}, ${sy})">
+      <g class="stat-box" style="animation-delay:${delay}s">
+        <rect width="${panelW}" height="68" rx="10" fill="${palette.cardAlt}" stroke="${palette.border}" stroke-width="1.2"/>
+        <text x="16" y="23" font-size="12" font-weight="700" fill="${palette.secondary}">${escapeXml(sc.label)}</text>
+        <text x="${panelW - 16}" y="25" text-anchor="end" font-size="18" font-weight="700" fill="${i === 2 ? palette.accent : palette.text}">${escapeXml(sc.value)}</text>
+        <text x="16" y="49" font-size="11.5" fill="${palette.secondary}">${escapeXml(sc.sub)}</text>
+      </g>
     </g>`;
   });
 
@@ -856,9 +862,11 @@ export async function renderProjectCard({ project, index, config, mode }) {
     const w = tag.length * 8 + 20;
     const delay = (0.35 + index * 0.12 + i * 0.08).toFixed(2);
     const el = `
-    <g class="prj-el" transform="translate(${tagX}, 160)" style="animation-delay:${delay}s">
-      <rect width="${w}" height="24" rx="6" fill="${palette.tagBg}" stroke="${palette.border}" stroke-width="1"/>
-      <text x="10" y="16" font-size="11.5" font-weight="700" fill="${palette.secondary}">${escapeXml(tag)}</text>
+    <g transform="translate(${tagX}, 160)">
+      <g class="prj-el" style="animation-delay:${delay}s">
+        <rect width="${w}" height="24" rx="6" fill="${palette.tagBg}" stroke="${palette.border}" stroke-width="1"/>
+        <text x="10" y="16" font-size="11.5" font-weight="700" fill="${palette.secondary}">${escapeXml(tag)}</text>
+      </g>
     </g>`;
     tagX += w + 8;
     return el;
@@ -907,9 +915,11 @@ export async function renderProjectCard({ project, index, config, mode }) {
       .join('\n    ')}
   </g>
   ${tagEls.join('\n')}
-  <g class="prj-el" transform="translate(${width - 30}, 176)" style="animation-delay:${(0.45 + index * 0.12).toFixed(2)}s">
-    <circle cx="-110" cy="-4" r="5" fill="${project.languageColor || palette.accent}"/>
-    <text x="-98" y="0" font-size="13" font-weight="700" fill="${palette.text}">${escapeXml(project.language || 'Code')}</text>
+  <g transform="translate(${width - 30}, 176)">
+    <g class="prj-el" style="animation-delay:${(0.45 + index * 0.12).toFixed(2)}s">
+      <circle cx="-110" cy="-4" r="5" fill="${project.languageColor || palette.accent}"/>
+      <text x="-98" y="0" font-size="13" font-weight="700" fill="${palette.text}">${escapeXml(project.language || 'Code')}</text>
+    </g>
   </g>
 `;
 
