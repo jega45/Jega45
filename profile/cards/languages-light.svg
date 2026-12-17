@@ -162,28 +162,34 @@
   <rect class="lang-sq" x="270" y="300" width="22" height="22" rx="4" fill="#663399" style="animation-delay:1.684s"/>
   <text x="36" y="344" font-size="11.5" fill="#7A5E5A">1 square = 1% of repo bytes</text>
   
-    <g class="lang-legend" transform="translate(330, 82)" style="animation-delay:0.30s">
-      <rect x="0" y="-12" width="16" height="16" rx="4" fill="#e34c26"/>
-      <text x="26" y="1" font-size="14" font-weight="700" fill="#1E0B0C">HTML</text>
-      <text x="264" y="1" text-anchor="end" font-size="14" font-weight="700" fill="#7A5E5A">42%</text>
-      <rect x="26" y="11" width="238" height="4" rx="2" fill="#F1E2DD"/>
-      <rect x="26" y="11" width="100" height="4" rx="2" fill="#e34c26"/>
+    <g transform="translate(330, 82)">
+      <g class="lang-legend" style="animation-delay:0.30s">
+        <rect x="0" y="-12" width="16" height="16" rx="4" fill="#e34c26"/>
+        <text x="26" y="1" font-size="14" font-weight="700" fill="#1E0B0C">HTML</text>
+        <text x="264" y="1" text-anchor="end" font-size="14" font-weight="700" fill="#7A5E5A">42%</text>
+        <rect x="26" y="11" width="238" height="4" rx="2" fill="#F1E2DD"/>
+        <rect x="26" y="11" width="100" height="4" rx="2" fill="#e34c26"/>
+      </g>
     </g>
 
-    <g class="lang-legend" transform="translate(330, 126)" style="animation-delay:0.46s">
-      <rect x="0" y="-12" width="16" height="16" rx="4" fill="#f1e05a"/>
-      <text x="26" y="1" font-size="14" font-weight="700" fill="#1E0B0C">JavaScript</text>
-      <text x="264" y="1" text-anchor="end" font-size="14" font-weight="700" fill="#7A5E5A">38%</text>
-      <rect x="26" y="11" width="238" height="4" rx="2" fill="#F1E2DD"/>
-      <rect x="26" y="11" width="90" height="4" rx="2" fill="#f1e05a"/>
+    <g transform="translate(330, 126)">
+      <g class="lang-legend" style="animation-delay:0.46s">
+        <rect x="0" y="-12" width="16" height="16" rx="4" fill="#f1e05a"/>
+        <text x="26" y="1" font-size="14" font-weight="700" fill="#1E0B0C">JavaScript</text>
+        <text x="264" y="1" text-anchor="end" font-size="14" font-weight="700" fill="#7A5E5A">38%</text>
+        <rect x="26" y="11" width="238" height="4" rx="2" fill="#F1E2DD"/>
+        <rect x="26" y="11" width="90" height="4" rx="2" fill="#f1e05a"/>
+      </g>
     </g>
 
-    <g class="lang-legend" transform="translate(330, 170)" style="animation-delay:0.62s">
-      <rect x="0" y="-12" width="16" height="16" rx="4" fill="#663399"/>
-      <text x="26" y="1" font-size="14" font-weight="700" fill="#1E0B0C">CSS</text>
-      <text x="264" y="1" text-anchor="end" font-size="14" font-weight="700" fill="#7A5E5A">20%</text>
-      <rect x="26" y="11" width="238" height="4" rx="2" fill="#F1E2DD"/>
-      <rect x="26" y="11" width="48" height="4" rx="2" fill="#663399"/>
+    <g transform="translate(330, 170)">
+      <g class="lang-legend" style="animation-delay:0.62s">
+        <rect x="0" y="-12" width="16" height="16" rx="4" fill="#663399"/>
+        <text x="26" y="1" font-size="14" font-weight="700" fill="#1E0B0C">CSS</text>
+        <text x="264" y="1" text-anchor="end" font-size="14" font-weight="700" fill="#7A5E5A">20%</text>
+        <rect x="26" y="11" width="238" height="4" rx="2" fill="#F1E2DD"/>
+        <rect x="26" y="11" width="48" height="4" rx="2" fill="#663399"/>
+      </g>
     </g>
 
 </svg>
