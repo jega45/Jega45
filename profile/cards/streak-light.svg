@@ -88,7 +88,6 @@
   <rect class="cal-sq" x="44" y="74" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.000s"/>
   <rect class="cal-sq" x="44" y="90" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.010s"/>
   <rect class="cal-sq" x="44" y="106" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.020s"/>
-  <rect class="cal-sq" x="44" y="122" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.030s"/>
   <rect class="cal-sq" x="60" y="74" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.014s"/>
   <rect class="cal-sq" x="60" y="90" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.024s"/>
   <rect class="cal-sq" x="60" y="106" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.034s"/>
@@ -451,6 +450,7 @@
   <rect class="cal-sq" x="876" y="106" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.748s"/>
   <rect class="cal-sq" x="876" y="122" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.758s"/>
   <rect class="cal-sq" x="876" y="138" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.768s"/>
+  <rect class="cal-sq" x="876" y="154" width="13" height="13" rx="2.8" fill="#F1E2DD" style="animation-delay:0.778s"/>
   <rect class="streak-sq" x="828" y="154" width="13" height="13" rx="2.8" fill="#E1141A" stroke="#1E0B0C" stroke-width="1" style="animation-delay:1.100s"/>
   <g transform="translate(44, 214)">
     <text x="0" y="11" font-size="11.5" fill="#7A5E5A">Less</text>
